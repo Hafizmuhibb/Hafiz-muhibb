@@ -1,0 +1,20 @@
+.img-profile{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid white;
+    box-shadow: 0 10px 30px rgba(0,0,0,.3);
+    display: block;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.img-profile:hover{
+    transform: scale(1.05);
+}
+
+body{
+    margin:0;
+    padding:0;
+}
